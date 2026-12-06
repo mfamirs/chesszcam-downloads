@@ -195,7 +195,7 @@ The [download page](https://zonchess.com/chesszcam-download.html) always shows t
 Every release lists the SHA-256 of each file. On Windows, open PowerShell in the folder with the file and run this, using the name of your file:
 
 ```powershell
-Get-FileHash .\ChessZCam-Studio-1.3.11-Setup.exe -Algorithm SHA256
+Get-FileHash .\ChessZCam-Studio-1.3.12-Setup.exe -Algorithm SHA256
 ```
 
 ### ChessZCam Studio
