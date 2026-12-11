@@ -58,7 +58,7 @@ It was built in Malaysia by an independent chess parent, shaped by six tournamen
 
 ## See it on real games
 
-The [zonChess YouTube channel](https://www.youtube.com/@zonchessZ) has real tournament games processed with ChessZCam, from early versions to the latest. To judge it, watch the full-length games: most were made with very little human correction. Some other videos are cut to keep them short. The footage comes from different cameras, angles and lenses, so you can see for yourself what ChessZCam reads well and where it still falls short. Older videos show older versions. If you spot a wrong move, please tell us.
+The [zonChess YouTube channel](https://www.youtube.com/@zonchessZ) has real tournament games processed with ChessZCam, from early versions to the latest. To judge it, watch the full-length games: most were made with very little human correction. Some other videos are cut to keep them short. The footage comes from different cameras, angles and lenses, so you can see for yourself what ChessZCam reads well and where it still falls short. Older videos show older versions. If you spot a move it misread, please tell us.
 
 ## Features
 
@@ -184,8 +184,8 @@ Viewer Mode lets a parent or coach outside the playing hall follow the live digi
 
 | App | Runs on | Use it to | Latest release |
 |---|---|---|---|
-| **ChessZCam Studio** | Windows 10 or 11, 64-bit | Analyze video, record from a webcam or capture card, use Detect Live and Live PGN, review, analyze and export, host Viewer, and be the camera for ChessZCam Live | [Studio 1.3.12](https://github.com/mfamirs/chesszcam-downloads/releases/tag/studio-v1.3.12) |
-| **ChessZCam for Android** | Android 7 or newer (recording and MP4 export need Android 10), with the phone held sideways | Record, analyze, use Detect Live and Live PGN, broadcast to the PC, use Viewer, and sync a PGN to a video | [Android 1.28.20](https://github.com/mfamirs/chesszcam-downloads/releases/tag/android-v1.28.20) |
+| **ChessZCam Studio** | Windows 10 or 11, 64-bit | Analyze video, record from a webcam or capture card, use Detect Live and Live PGN, review, analyze and export, host Viewer, and be the camera for ChessZCam Live | [Studio 1.3.13](https://github.com/mfamirs/chesszcam-downloads/releases/tag/studio-v1.3.13) |
+| **ChessZCam for Android** | Android 7 or newer (recording and MP4 export need Android 10), with the phone held sideways | Record, analyze, use Detect Live and Live PGN, broadcast to the PC, use Viewer, and sync a PGN to a video | [Android 1.28.21](https://github.com/mfamirs/chesszcam-downloads/releases/tag/android-v1.28.21) |
 | **ChessZCam Live vMix** | Windows 10 or 11, 64-bit, on the same PC as vMix or OBS | Run the operator console and the on-air overlay for vMix or OBS, fed by the phone app or Studio | [Live 1.14.12](https://github.com/mfamirs/chesszcam-downloads/releases/tag/live-vmix-v1.14.12) |
 
 The [download page](https://zonchess.com/chesszcam-download.html) always shows the newest version of all three.
@@ -195,7 +195,7 @@ The [download page](https://zonchess.com/chesszcam-download.html) always shows t
 Every release lists the SHA-256 of each file. On Windows, open PowerShell in the folder with the file and run this, using the name of your file:
 
 ```powershell
-Get-FileHash .\ChessZCam-Studio-1.3.12-Setup.exe -Algorithm SHA256
+Get-FileHash .\ChessZCam-Studio-1.3.13-Setup.exe -Algorithm SHA256
 ```
 
 ### ChessZCam Studio
@@ -314,7 +314,7 @@ ChessZCam grew from ChessCam, and it builds on open-source work such as Stockfis
 
 ## Feedback
 
-Every report during the trial is read and helps decide the next fix. In the app, tap **Feedback** on the Home screen, use the [feedback page](https://zonchess.com/feedback.html?product=ChessZCam), or email [admin@zonchess.com](mailto:admin@zonchess.com).
+Every report during the trial is read and helps shape the next release. In the app, tap **Feedback** on the Home screen, use the [feedback page](https://zonchess.com/feedback.html?product=ChessZCam), or email [admin@zonchess.com](mailto:admin@zonchess.com).
 
 ## Thank you
 
